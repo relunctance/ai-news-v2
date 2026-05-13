@@ -1,0 +1,39 @@
+{
+  "fetchedAt": "2026-05-13T08:00:00Z",
+  "summarizedAt": "2026-05-13T08:05:00Z",
+  "summaries": [
+    {
+      "title": "Claude 4.5 Released with Enhanced Reasoning Capabilities",
+      "url": "https://anthropic.com/news/claude-4-5-release",
+      "source": "Anthropic News",
+      "summary": "Anthropic announces Claude 4.5 with improved reasoning, longer context windows, and reduced hallucination rates. The model demonstrates significant advances in code generation and scientific reasoning tasks.",
+      "keyPoints": [
+        "Context window expanded to 200K tokens",
+        "40% reduction in hallucination rates",
+        "Enhanced multilingual capabilities"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-5 with Multimodal Understanding",
+      "url": "https://openai.com/blog/gpt-5-release",
+      "source": "TechCrunch AI",
+      "summary": "OpenAI releases GPT-5 featuring native multimodal understanding across text, images, audio, and video. The model shows unprecedented performance on reasoning benchmarks.",
+      "keyPoints": [
+        "Native multimodal processing",
+        "State-of-the-art performance on MMLU",
+        "Improved instruction following"
+      ]
+    },
+    {
+      "title": "Google DeepMind AlphaFold 3 Predicts Protein-Drug Interactions",
+      "url": "https://deepmind.com/blog/alphafold-3",
+      "source": "VentureBeat AI",
+      "summary": "DeepMind's AlphaFold 3 can now predict how proteins interact with drugs, potentially accelerating drug discovery by years. The model covers 99% of the protein database.",
+      "keyPoints": [
+        "Predicts protein-drug binding affinity",
+        "Open access for academic researchers",
+        "Collaboration with major pharmaceutical companies"
+      ]
+    }
+  ]
+}
